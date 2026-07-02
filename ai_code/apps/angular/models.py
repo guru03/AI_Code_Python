@@ -57,24 +57,24 @@ class Angular(models.Model):
         choices=CODE_LANGUAGE_CHOICES,
         default="typescript"
     )
-    code_block_title = models.TextField(blank=True, null=True)
-    code_block = models.TextField(blank=True, null=True)
+    code_title = models.TextField(blank=True, null=True)
+    code_editor = models.TextField(blank=True, null=True)
     
     code_language2 = models.CharField(
         max_length=50,
         choices=CODE_LANGUAGE_CHOICES,
         default="typescript"
     )
-    code_block_title2 = models.TextField(blank=True, null=True)
-    code_block2 = models.TextField(blank=True, null=True)
+    code_title2 = models.TextField(blank=True, null=True)
+    code_editor2 = models.TextField(blank=True, null=True)
     
     code_language3 =models.CharField(
         max_length=50,
         choices=CODE_LANGUAGE_CHOICES,
         default="typescript"
     )
-    code_block_title3 = models.TextField(blank=True, null=True)
-    code_block3 = models.TextField(blank=True, null=True)
+    code_title3 = models.TextField(blank=True, null=True)
+    code_editor3 = models.TextField(blank=True, null=True)
     
     answer3 = models.TextField(blank=True, null=True)
     answer4 = models.TextField(blank=True, null=True)

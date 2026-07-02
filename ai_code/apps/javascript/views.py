@@ -1,12 +1,12 @@
 from rest_framework import viewsets, status, filters
 from rest_framework.decorators import action, api_view
 from rest_framework.response import Response
-from natsort import natsorted
 
 from apps.javascript.serializers import JavascriptSerializer
 from apps.javascript.models import Javascript
 from common_enum.status import WorkStatus
 from common_utils.sorting import natural_sort
+from django.db.models import Count
 
 
 class JavascriptViewSet(viewsets.ModelViewSet):
@@ -30,6 +30,22 @@ class JavascriptViewSet(viewsets.ModelViewSet):
         )
         serializer = self.get_serializer(queryset_sorted, many=True)
         return Response(serializer.data)
+    
+    # New action: count by topic
+    @action(detail=False, methods=["get"])
+    def count_by_topic(self, request):
+        topic = request.query_params.get("topic")  # e.g. ?topic=rxjs
+        if not topic:
+            return Response({"error": "Topic parameter is required"}, status=400)
+
+        count = Javascript.objects.filter(topic=topic).count()
+        return Response({"topic": topic, "count": count})
+
+    # New action: summary of all topics
+    @action(detail=False, methods=["get"])
+    def topics_summary(self, request):
+        summary = Javascript.objects.values("topic").annotate(total=Count("id"))
+        return Response(summary)
 
     # Custom action: publish
     @action(detail=True, methods=["post"])

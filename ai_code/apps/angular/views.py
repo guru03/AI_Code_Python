@@ -5,6 +5,7 @@ from django.db.models import Count
 from apps.angular.models import Angular
 from apps.angular.serializers import AngularSerializer
 from common_utils.sorting import natural_sort
+from common_utils.pagination import AngularCursorPagination
 
 
 class AngularViewSet(viewsets.ModelViewSet):
@@ -14,6 +15,7 @@ class AngularViewSet(viewsets.ModelViewSet):
     filter_backends = [filters.OrderingFilter]
     ordering_fields = ["serial_number", "created_at", "updated_at"]
     ordering = ["serial_number"]
+    # pagination_class = AngularCursorPagination
 
     @action(detail=False, methods=["get"])
     def ascending(self, request):

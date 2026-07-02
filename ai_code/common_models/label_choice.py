@@ -34,44 +34,98 @@ TOPICS_CHOICES = [
     ("Expert Angular", "expert_angular"),
 ]
 
-JAVASCRIPT_TOPICS_CHOICES = [
-    ("javascript_fundamentals", "JavaScript Fundamentals"),
-    ("control_flow", "Control Flow"),
-    ("functions", "Functions"),
-    ("scope_closures", "Scope & Closures"),
-    ("objects", "Objects"),
-    ("arrays", "Arrays"),
-    ("strings", "Strings"),
-    ("numbers_math", "Numbers & Math"),
-    ("dates_time", "Dates & Time"),
-    ("error_handling", "Error Handling"),
-    ("es6_features", "ES6+ Features"),
-    ("classes_oop", "Classes & OOP"),
-    ("prototypes_inheritance", "Prototypes & Inheritance"),
-    ("asynchronous_javascript", "Asynchronous JavaScript"),
-    ("modules", "Modules"),
-    ("dom_manipulation", "DOM Manipulation"),
-    ("events", "Events"),
-    ("browser_apis", "Browser APIs"),
-    ("timers", "Timers"),
-    ("storage", "Storage"),
-    ("networking", "Networking"),
-    ("web_apis", "Web APIs"),
-    ("javascript_runtime", "JavaScript Runtime"),
-    ("advanced_functions", "Advanced Functions"),
-    ("advanced_javascript_concepts", "Advanced JavaScript Concepts"),
-    ("memory_management", "Memory Management"),
-    ("performance_optimization", "Performance Optimization"),
-    ("security", "Security"),
-    ("testing", "Testing"),
-    ("design_patterns", "Design Patterns"),
-    ("functional_programming", "Functional Programming"),
-    ("modern_javascript_ecosystem", "Modern JavaScript Ecosystem"),
-    ("javascript_browser", "JavaScript in the Browser"),
-    ("typescript_for_javascript", "TypeScript for JavaScript Developers"),
-    ("interview_coding_topics", "Interview & Coding Topics"),
-    ("others", "Others"),
+JAVASCRIPT_TOPICS_CHOICES2 = [
+    ("Advanced Functions", "advanced_functions"),
+    ("Advanced JavaScript Concepts", "advanced_javascript_concepts"),
+    ("Arrays", "arrays"),
+    ("Asynchronous JavaScript", "asynchronous_javascript"),
+    ("Browser APIs", "browser_apis"),
+    ("Classes & OOP", "classes_oop"),
+    ("Control Flow", "control_flow"),
+    ("Dates & Time", "dates_time"),
+    ("Design Patterns", "design_patterns"),
+    ("DOM Manipulation", "dom_manipulation"),
+    ("Error Handling", "error_handling"),
+    ("ES6+ Features", "es6_features"),
+    ("Events", "events"),
+    ("Functions", "functions"),
+    ("Functional Programming", "functional_programming"),
+    ("Interview & Coding Topics", "interview_coding_topics"),
+    ("JavaScript Fundamentals", "javascript_fundamentals"),
+    ("JavaScript in the Browser", "javascript_browser"),
+    ("JavaScript Runtime", "javascript_runtime"),
+    ("Memory Management", "memory_management"),
+    ("Modules", "modules"),
+    ("Modern JavaScript Ecosystem", "modern_javascript_ecosystem"),
+    ("Networking", "networking"),
+    ("Numbers & Math", "numbers_math"),
+    ("Objects", "objects"),
+    ("Performance Optimization", "performance_optimization"),
+    ("Prototypes & Inheritance", "prototypes_inheritance"),
+    ("Scope & Closures", "scope_closures"),
+    ("Security", "security"),
+    ("Storage", "storage"),
+    ("Strings", "strings"),
+    ("Testing", "testing"),
+    ("Timers", "timers"),
+    ("TypeScript for JavaScript Developers", "typescript_for_javascript"),
+    ("Web APIs", "web_apis"),
+    ("Others", "others"),
 ]
+
+JAVASCRIPT_TOPICS_CHOICES = [
+    # Fundamentals
+    ("JavaScript Fundamentals", "javascript_fundamentals"),
+    ("Control Flow", "control_flow"),
+    ("Functions", "functions"),
+    ("Advanced Functions", "advanced_functions"),
+    ("Scope & Closures", "scope_closures"),
+
+    # Data Types & Structures
+    ("Strings", "strings"),
+    ("Numbers & Math", "numbers_math"),
+    ("Dates & Time", "dates_time"),
+    ("Arrays", "arrays"),
+    ("Objects", "objects"),
+    ("Prototypes & Inheritance", "prototypes_inheritance"),
+    ("Classes & OOP", "classes_oop"),
+
+    # Modern Features
+    ("ES6+ Features", "es6_features"),
+    ("Modules", "modules"),
+    ("Modern JavaScript Ecosystem", "modern_javascript_ecosystem"),
+    ("TypeScript for JavaScript Developers", "typescript_for_javascript"),
+
+    # Asynchronous & Runtime
+    ("Asynchronous JavaScript", "asynchronous_javascript"),
+    ("Events", "events"),
+    ("Timers", "timers"),
+    ("DOM Manipulation", "dom_manipulation"),
+    ("Browser APIs", "browser_apis"),
+    ("Web APIs", "web_apis"),
+    ("Networking", "networking"),
+    ("Storage", "storage"),
+    ("JavaScript Runtime", "javascript_runtime"),
+    ("JavaScript in the Browser", "javascript_browser"),
+
+    # Advanced Concepts
+    ("Functional Programming", "functional_programming"),
+    ("Design Patterns", "design_patterns"),
+    ("Advanced JavaScript Concepts", "advanced_javascript_concepts"),
+
+    # Quality & Performance
+    ("Error Handling", "error_handling"),
+    ("Testing", "testing"),
+    ("Performance Optimization", "performance_optimization"),
+    ("Memory Management", "memory_management"),
+    ("Security", "security"),
+
+    # Miscellaneous
+    ("Interview & Coding Topics", "interview_coding_topics"),
+    ("Others", "others"),
+]
+
+
 
 
 TOPIC_CHOICES1 = [
